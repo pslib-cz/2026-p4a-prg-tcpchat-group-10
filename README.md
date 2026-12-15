@@ -152,7 +152,7 @@ Podrobnosti popisují specy:
 
 ## 🕵️ Co vidí útočník na síti
 
-Nástroj [`tools/Spy`](tools/Spy/Program.cs) stojí mezi klienty a serverem, všechno přeposílá beze změny a každý řádek vypíše. Protože spojení je v TLS, špion vidí jen nečitelné šifrované bajty, ani veřejný chat, ani jména. Klient přes něj projde, protože certifikát patří serveru a otisk sedí. Kdyby špion podstrčil vlastní certifikát, klient spojení odmítne.
+Nástroj [`tools/Spy`](tools/Spy/Program.cs) stojí mezi klienty a serverem, všechno přeposílá beze změny a každý zachycený blok vypíše. Protože spojení je v TLS, špion vidí jen nečitelné šifrované bajty (vypisuje jejich velikost a začátek v hex), ani veřejný chat, ani jména. Klient přes něj projde, protože certifikát patří serveru a otisk sedí. Kdyby špion podstrčil vlastní certifikát, klient spojení odmítne.
 
 ```powershell
 dotnet run --project Server
